@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+benv/
+env/
+venv/
+*.sqlite3
+
+# Environment variables - NEVER commit these files with secrets
+.env
+.env.local
+.env.*.local
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal/test files
+test_all.py
+test_app.py
+validate_clone.ps1
+check_swagger.py
+run.py
+scripts/
+
+# Firebase and sensitive configs
+firebase-key.json
+service-account-key.json
+
+# Legacy auth folder (migrated to authentication/)
+app/auth/
+
+# Model files not needed in repo
+app/vaccinations/models.py
+
+# Upload directories
+app/uploads/
